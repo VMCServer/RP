@@ -1,0 +1,6 @@
+{
+    "parent":  "custom:item/voter_cube_all",
+    "textures":  {
+                     "all":  "custom:item/simulation_block"
+                 }
+}
