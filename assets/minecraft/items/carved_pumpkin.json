@@ -4,7 +4,7 @@
     "property": "minecraft:custom_model_data",
     "fallback": {
       "type": "minecraft:model",
-      "model": "minecraft:item/carved_pumpkin"
+      "model": "minecraft:block/carved_pumpkin"
     },
     "entries": [
       {
@@ -144,140 +144,7 @@
         "threshold": 20,
         "model": {
           "type": "minecraft:model",
-          "model": "custom:item/egg/gold"
-        }
-      },
-      {
-        "threshold": 21,
-        "model": {
-          "type": "minecraft:model",
-          "model": "custom:item/egg/bdubs"
-        }
-      },
-      {
-        "threshold": 22,
-        "model": {
-          "type": "minecraft:model",
-          "model": "custom:item/egg/beef"
-        }
-      },
-      {
-        "threshold": 23,
-        "model": {
-          "type": "minecraft:model",
-          "model": "custom:item/egg/cleo"
-        }
-      },
-      {
-        "threshold": 24,
-        "model": {
-          "type": "minecraft:model",
-          "model": "custom:item/egg/cub"
-        }
-      },
-      {
-        "threshold": 25,
-        "model": {
-          "type": "minecraft:model",
-          "model": "custom:item/egg/docm"
-        }
-      },
-      {
-        "threshold": 26,
-        "model": {
-          "type": "minecraft:model",
-          "model": "custom:item/egg/false"
-        }
-      },
-      {
-        "threshold": 27,
-        "model": {
-          "type": "minecraft:model",
-          "model": "custom:item/egg/grian"
-        }
-      },
-      {
-        "threshold": 28,
-        "model": {
-          "type": "minecraft:model",
-          "model": "custom:item/egg/hypno"
-        }
-      },
-      {
-        "threshold": 29,
-        "model": {
-          "type": "minecraft:model",
-          "model": "custom:item/egg/impulse"
-        }
-      },
-      {
-        "threshold": 30,
-        "model": {
-          "type": "minecraft:model",
-          "model": "custom:item/egg/iskall"
-        }
-      },
-      {
-        "threshold": 31,
-        "model": {
-          "type": "minecraft:model",
-          "model": "custom:item/egg/jevin"
-        }
-      },
-      {
-        "threshold": 32,
-        "model": {
-          "type": "minecraft:model",
-          "model": "custom:item/egg/joe"
-        }
-      },
-      {
-        "threshold": 33,
-        "model": {
-          "type": "minecraft:model",
-          "model": "custom:item/egg/pearl"
-        }
-      },
-      {
-        "threshold": 34,
-        "model": {
-          "type": "minecraft:model",
-          "model": "custom:item/egg/scar"
-        }
-      },
-      {
-        "threshold": 35,
-        "model": {
-          "type": "minecraft:model",
-          "model": "custom:item/egg/stress"
-        }
-      },
-      {
-        "threshold": 36,
-        "model": {
-          "type": "minecraft:model",
-          "model": "custom:item/egg/wels"
-        }
-      },
-      {
-        "threshold": 37,
-        "model": {
-          "type": "minecraft:model",
-          "model": "custom:item/egg/xb"
-        }
-      },
-      {
-        "threshold": 38,
-        "model": {
-          "type": "minecraft:model",
-          "model": "custom:item/egg/xisuma"
-        }
-      },
-      {
-        "threshold": 39,
-        "model": {
-          "type": "minecraft:model",
-          "model": "custom:item/egg/zed"
+          "model": "minecraft:block/carved_pumpkin"
         }
       },
       {
@@ -487,7 +354,7 @@
         "threshold": 69,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:item/carved_pumpkin"
+          "model": "minecraft:block/carved_pumpkin"
         }
       },
       {
