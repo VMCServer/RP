@@ -1,33 +1,47 @@
 {
-    "model":  {
-                  "type":  "minecraft:range_dispatch",
-                  "property":  "minecraft:custom_model_data",
-                  "entries":  [
-                                  {
-                                      "threshold":  1,
-                                      "model":  {
-                                                    "type":  "minecraft:model",
-                                                    "model":  "custom:item/x_sword"
-                                                }
-                                  },
-                                  {
-                                      "threshold":  2,
-                                      "model":  {
-                                                    "type":  "minecraft:model",
-                                                    "model":  "custom:item/do_blade"
-                                                }
-                                  },
-                                  {
-                                      "threshold":  10,
-                                      "model":  {
-                                                    "type":  "minecraft:model",
-                                                    "model":  "minecraft:item/netherite_sword_eye"
-                                                }
-                                  }
-                              ],
-                  "fallback":  {
-                                   "type":  "minecraft:model",
-                                   "model":  "minecraft:item/netherite_sword"
-                               }
-              }
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "entries": [
+      {
+        "threshold": 1,
+        "model": {
+          "type": "minecraft:model",
+          "model": "custom:item/x_sword"
+        }
+      },
+      {
+        "threshold": 2,
+        "model": {
+          "type": "minecraft:model",
+          "model": "custom:item/do_blade"
+        }
+      },
+      {
+        "threshold": 3,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/netherite_sword"
+        }
+      },
+      {
+        "threshold": 10,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/netherite_sword_eye"
+        }
+      },
+      {
+        "threshold": 11,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/netherite_sword"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/netherite_sword"
+    }
+  }
 }

@@ -1,40 +1,54 @@
 {
-    "model":  {
-                  "type":  "minecraft:range_dispatch",
-                  "property":  "minecraft:custom_model_data",
-                  "entries":  [
-                                  {
-                                      "threshold":  1,
-                                      "model":  {
-                                                    "type":  "minecraft:model",
-                                                    "model":  "custom:item/netherite_pickaxe_fortune"
-                                                }
-                                  },
-                                  {
-                                      "threshold":  2,
-                                      "model":  {
-                                                    "type":  "minecraft:model",
-                                                    "model":  "custom:item/x_pickaxe"
-                                                }
-                                  },
-                                  {
-                                      "threshold":  3,
-                                      "model":  {
-                                                    "type":  "minecraft:model",
-                                                    "model":  "custom:item/do/artifacts/anoldfriendspickaxe"
-                                                }
-                                  },
-                                  {
-                                      "threshold":  10,
-                                      "model":  {
-                                                    "type":  "minecraft:model",
-                                                    "model":  "minecraft:item/netherite_pickaxe_feather"
-                                                }
-                                  }
-                              ],
-                  "fallback":  {
-                                   "type":  "minecraft:model",
-                                   "model":  "minecraft:item/netherite_pickaxe"
-                               }
-              }
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "entries": [
+      {
+        "threshold": 1,
+        "model": {
+          "type": "minecraft:model",
+          "model": "custom:item/netherite_pickaxe_fortune"
+        }
+      },
+      {
+        "threshold": 2,
+        "model": {
+          "type": "minecraft:model",
+          "model": "custom:item/x_pickaxe"
+        }
+      },
+      {
+        "threshold": 3,
+        "model": {
+          "type": "minecraft:model",
+          "model": "custom:item/do/artifacts/anoldfriendspickaxe"
+        }
+      },
+      {
+        "threshold": 4,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/netherite_pickaxe"
+        }
+      },
+      {
+        "threshold": 10,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/netherite_pickaxe_feather"
+        }
+      },
+      {
+        "threshold": 11,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/netherite_pickaxe"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/netherite_pickaxe"
+    }
+  }
 }

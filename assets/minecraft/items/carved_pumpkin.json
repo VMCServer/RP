@@ -783,6 +783,13 @@
           "type": "minecraft:model",
           "model": "custom:item/solarpunk_hat"
         }
+      },
+      {
+        "threshold": 138,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/carved_pumpkin"
+        }
       }
     ]
   }
