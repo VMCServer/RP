@@ -1,0 +1,6 @@
+{
+  "parent": "custom:item/do_bow",
+  "textures": {
+    "layer0": "custom:item/do_bow_pulling_0"
+  }
+}
